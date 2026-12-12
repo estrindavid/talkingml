@@ -49,6 +49,8 @@ website:
         href: /index.xml
       - text: SE Webring
         href: https://se-webring.xyz/
+      - text: Slop Monkey AI humanizer
+        href: https://slopmonkey.app/
 
 format:
   html:
