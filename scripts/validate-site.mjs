@@ -100,6 +100,11 @@ for (const [name, html] of [
       html.includes("SE Webring"),
     `${name} footer is missing the SE Webring link`,
   );
+  check(
+    html.includes('href="https://slopmonkey.app/"') &&
+      html.includes("Slop Monkey"),
+    `${name} footer is missing the Slop Monkey link`,
+  );
 }
 
 for (const label of ["Progress", "Interviews", "About"]) {
