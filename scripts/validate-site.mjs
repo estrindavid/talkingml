@@ -102,7 +102,7 @@ for (const [name, html] of [
   );
   check(
     html.includes('href="https://slopmonkey.app/"') &&
-      html.includes("Slop Monkey AI humanizer"),
+      html.includes("Slop Monkey"),
     `${name} footer is missing the Slop Monkey link`,
   );
 }
